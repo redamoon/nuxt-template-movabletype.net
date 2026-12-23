@@ -1,5 +1,7 @@
 # nuxt-template-movabletype.net
 
+Requires Node.js `^22.22.3 || ^24.15.0 || >=26.0.0`.
+
 ## Build Setup
 
 ```bash
@@ -17,4 +19,4 @@ $ yarn start
 $ yarn generate
 ```
 
-For detailed explanation on how things work, check out [Nuxt.js docs](https://nuxtjs.org).
+For detailed explanation on how things work, check out [Nuxt docs](https://nuxt.com).

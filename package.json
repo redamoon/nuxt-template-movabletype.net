@@ -1,33 +1,47 @@
 {
   "name": "nuxt-template-movabletype.net",
   "version": "1.0.0",
+  "description": "Nuxt template for Movable Type.net",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "nuxt",
+    "dev": "nuxt dev",
     "build": "nuxt build",
-    "start": "nuxt start",
+    "start": "nuxt preview",
     "generate": "nuxt generate",
-    "lint:js": "eslint --ext .js,.vue --ignore-path .gitignore .",
-    "lint:style": "stylelint **/*.{vue,css} --ignore-path .gitignore",
+    "postinstall": "nuxt prepare",
+    "lint:js": "eslint .",
+    "lint:style": "stylelint \"**/*.{vue,css}\" --ignore-path .gitignore",
     "lint": "yarn lint:js && yarn lint:style"
   },
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
+  },
   "dependencies": {
-    "@nuxtjs/axios": "^5.12.0",
-    "nuxt": "^2.14.0"
+    "luxon": "^3.7.2",
+    "nuxt": "^4.7.1"
   },
   "devDependencies": {
-    "@nuxtjs/eslint-config": "^3.1.0",
-    "@nuxtjs/eslint-module": "^2.0.0",
-    "@nuxtjs/stylelint-module": "^4.0.0",
-    "babel-eslint": "^10.1.0",
-    "eslint": "^7.5.0",
-    "eslint-config-prettier": "^6.11.0",
-    "eslint-plugin-nuxt": "^1.0.0",
-    "eslint-plugin-prettier": "^3.1.4",
-    "luxon": "^1.25.0",
-    "prettier": "^2.0.5",
-    "stylelint": "^13.6.1",
-    "stylelint-config-prettier": "^8.0.2",
-    "stylelint-config-standard": "^20.0.0"
+    "@nuxt/eslint": "^1.17.0",
+    "@nuxtjs/stylelint-module": "^5.2.1",
+    "@vue/compiler-sfc": "^3.5.48",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-prettier": "^5.5.7",
+    "postcss": "^8.5.35",
+    "postcss-html": "^2.0.1",
+    "prettier": "^3.10.3",
+    "rolldown": "^1.6.0",
+    "stylelint": "^16.26.1",
+    "stylelint-config-html": "^2.0.0",
+    "stylelint-config-standard": "^36.0.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.5"
+  },
+  "resolutions": {
+    "domutils": "^4.1.2",
+    "luxon": "^3.7.2",
+    "minimatch": "^11.0.22",
+    "tar": "^8.1.12"
   }
 }
