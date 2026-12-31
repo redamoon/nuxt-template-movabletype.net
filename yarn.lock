@@ -3572,14 +3572,13 @@ glob-parent@^6.0.2:
   dependencies:
     is-glob "^4.0.3"
 
-glob@^14.0.7:
-  version "14.0.9"
-  resolved "https://registry.yarnpkg.com/glob/-/glob-14.0.9.tgz#be87ef7a3dbf685daa142223d1df18bfb8587566"
-  integrity sha512-b/6Wnp44YaDWEjgsUduPeOq2X/1/ZvhRpSOwKI5+QpCtLKGpCydMXuQDcmiqFOVosTOoI+g7vXwZrmpz9bU9Lw==
+glob@^14.0.7, glob@^15.0.20:
+  version "15.0.20"
+  resolved "https://registry.yarnpkg.com/glob/-/glob-15.0.20.tgz#68842274a99799a67956f1e5263f2b2a6a7f5ce6"
+  integrity sha512-zbhDoU5polLwHCs+HMtGxj9JmcOtIu/hZu1nJ2l5HPpG/63m5/RN+hxbbrkQ482YYTgcOLiU0XL8tTuHACVrzQ==
   dependencies:
-    minimatch "^11.0.8"
-    minipass "^7.1.3"
-    path-scurry "^3.0.0"
+    minimatch "^11.0.31"
+    path-scurry "^4.1.8"
 
 global-modules@^2.0.0:
   version "2.0.0"
@@ -4244,7 +4243,7 @@ locate-path@^8.0.0:
   dependencies:
     p-locate "^6.0.0"
 
-lru-cache@^11.0.0, lru-cache@^11.5.3:
+lru-cache@^11.5.3:
   version "11.6.6"
   resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-11.6.6.tgz#b23a420b6a7ec7ab2223fc4ac8ae9a11f0ecaf9a"
   integrity sha512-Heyr7jU6mBSH7OHibrSrq9YqnGbWmIoYpJgGwhht+5bKBRHK1yPNf/OFk+1MnWTewID1IoALBqctcte5zvu/Kw==
@@ -4365,18 +4364,13 @@ mimic-fn@^4.0.0:
   resolved "https://registry.yarnpkg.com/mimic-fn/-/mimic-fn-4.0.0.tgz#60a90550d5cb0b239cca65d893b1a53b29871ecc"
   integrity sha512-vqiC06CuhBTUdZH+RYl8sFrL096vA45Ok5ISO6sE/Mr1jRbGH4Csnhi8f3wKVl7x8mO4Au7Ir9D3Oyv1VYMFJw==
 
-minimatch@^10.2.2, minimatch@^11.0.1, minimatch@^11.0.25, minimatch@^11.0.5, minimatch@^11.0.8, "minimatch@^9.0.9 || ^10.2.6 || ^11.0.12":
+minimatch@^10.2.2, minimatch@^11.0.1, minimatch@^11.0.25, minimatch@^11.0.31, minimatch@^11.0.5, "minimatch@^9.0.9 || ^10.2.6 || ^11.0.12":
   version "11.0.31"
   resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.31.tgz#0ed6471cfdd89d4ea5cf999582a5f8fc65d6ca76"
   integrity sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==
   dependencies:
     "@isaacs/nonrecursive-glob-match" "^1.1.14"
     brace-expansion "^5.1.6"
-
-minipass@^7.1.2, minipass@^7.1.3:
-  version "7.1.3"
-  resolved "https://registry.yarnpkg.com/minipass/-/minipass-7.1.3.tgz#79389b4eb1bb2d003a9bba87d492f2bd37bdc65b"
-  integrity sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A==
 
 mlly@^1.7.4, mlly@^1.8.0, mlly@^1.8.2:
   version "1.8.2"
@@ -4832,13 +4826,10 @@ path-parse@^1.0.7:
   resolved "https://registry.yarnpkg.com/path-parse/-/path-parse-1.0.7.tgz#fbc114b60ca42b30d9daf5858e4bd68bbedb6735"
   integrity sha512-LDJzPVEEEPR+y48z93A0Ed0yXb8pAByGWo/k5YYdYgpY2/2EsOsksJrq7lOHxryrVOn1ejG6oAp8ahvOIQD8sw==
 
-path-scurry@^3.0.0:
-  version "3.0.3"
-  resolved "https://registry.yarnpkg.com/path-scurry/-/path-scurry-3.0.3.tgz#c62767ea4ee5ed008105041b93586d4df7f288b6"
-  integrity sha512-Ie3c3F+7WJOUCr0r8V8uEunY5Sj4PGFDoBZvFw7JmHJs/+H5GZK+GsIM8tHMcZy7c27Zj+U1NOcVzqlC7tBJpg==
-  dependencies:
-    lru-cache "^11.0.0"
-    minipass "^7.1.2"
+path-scurry@^4.1.8:
+  version "4.1.8"
+  resolved "https://registry.yarnpkg.com/path-scurry/-/path-scurry-4.1.8.tgz#d8f4b39a092bc8dbd3000c635a2fbb56bbf20464"
+  integrity sha512-Mv6fY5Eyc8PaF4BzBYbAWaTzpcF8nEzFF9O6hRVuiPI7TdJg5HYVtqgkilP8HbGAHpfHzI5jtlaB8GDKFMAr3Q==
 
 path-type@^4.0.0:
   version "4.0.0"
